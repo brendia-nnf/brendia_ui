@@ -17,6 +17,9 @@ export function InquiryForm({ programName }: { programName: string }) {
     preferredDates: "",
     message: "",
   });
+  // Anti-spam: render timestamp + honeypot polje (vidi /api/contact)
+  const [startedAt] = useState(() => Date.now());
+  const [honeypot, setHoneypot] = useState("");
   const [errors, setErrors] = useState<Record<string, string | undefined>>({});
   const [status, setStatus] = useState<"idle" | "sending" | "success" | "error">(
     "idle"
@@ -69,6 +72,8 @@ export function InquiryForm({ programName }: { programName: string }) {
           phone: form.phone,
           subject: `Upit za termin: ${programName}`,
           message: messageLines,
+          website: honeypot,
+          startedAt,
         }),
       });
 
@@ -102,6 +107,22 @@ export function InquiryForm({ programName }: { programName: string }) {
 
   return (
     <form onSubmit={handleSubmit} className="space-y-4" id="inquiry">
+      {/* Honeypot: skriveno polje, pravi korisnici ga nikad ne popune */}
+      <div
+        aria-hidden="true"
+        style={{ position: "absolute", left: "-9999px", width: 0, height: 0, overflow: "hidden" }}
+      >
+        <label htmlFor="inquiry-website">Website</label>
+        <input
+          id="inquiry-website"
+          type="text"
+          name="website"
+          tabIndex={-1}
+          autoComplete="off"
+          value={honeypot}
+          onChange={(e) => setHoneypot(e.target.value)}
+        />
+      </div>
       <div className="grid sm:grid-cols-2 gap-4">
         <Input
           label={t("name")}
