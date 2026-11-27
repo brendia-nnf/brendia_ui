@@ -458,18 +458,18 @@
       "intro": "Uz mogućnost izdavanja R-1 računa, edukaciju možete platiti:",
       "bullets": [
         "karticom ili uplatom na račun",
-        "jednokratno karticama svih banaka: Premium Visa Card, Diners, Maestro, Mastercard, Visa Electron, Visa",
-        "na rate bez kamata, prema tablici"
+        "jednokratno svim karticama",
+        "na rate, prema tablici u nastavku"
       ],
       "table": {
+        "bank": "Banka izdavatelj",
         "cards": "Kartice",
-        "above80": "Broj rata (iznad 80 €)",
-        "above500": "Broj rata (iznad 500 €)",
-        "above1500": "Broj rata (iznad 1.500 €)",
-        "interest": "Kamate",
-        "interestFree": "Bez kamata"
+        "installments": "Broj rata",
+        "r2_12": "2–12 rata",
+        "r2_24": "2–24 rate",
+        "oneTime": "Jednokratno"
       },
-      "note": "*Za iznose do 80 € moguće je isključivo jednokratno plaćanje karticama svih banaka. **Dostupno samo za individualne Mastercard kreditne kartice."
+      "note": "Jednokratno plaćanje moguće je putem svih kartica. Obročna otplata dostupna je za navedene kartice i banke izdavatelje, prema ugovorenim uvjetima."
     }
   },
   "courseDetail": {
@@ -714,18 +714,18 @@
       "intro": "Uz mogućnost izdavanja R-1 računa, edukaciju možete platiti:",
       "bullets": [
         "karticom ili uplatom na račun",
-        "jednokratno karticama svih banaka: Premium Visa Card, Diners, Maestro, Mastercard, Visa Electron, Visa",
-        "na rate bez kamata, prema tablici"
+        "jednokratno svim karticama",
+        "na rate, prema tablici u nastavku"
       ],
       "table": {
+        "bank": "Banka izdavatelj",
         "cards": "Kartice",
-        "above80": "Broj rata (iznad 80 €)",
-        "above500": "Broj rata (iznad 500 €)",
-        "above1500": "Broj rata (iznad 1.500 €)",
-        "interest": "Kamate",
-        "interestFree": "Bez kamata"
+        "installments": "Broj rata",
+        "r2_12": "2–12 rata",
+        "r2_24": "2–24 rate",
+        "oneTime": "Jednokratno"
       },
-      "note": "*Za iznose do 80 € moguće je isključivo jednokratno plaćanje karticama svih banaka. **Dostupno samo za individualne Mastercard kreditne kartice."
+      "note": "Jednokratno plaćanje moguće je putem svih kartica. Obročna otplata dostupna je za navedene kartice i banke izdavatelje, prema ugovorenim uvjetima."
     },
     "refundPolicy": {
       "title": "Politika povrata i otkazivanja",

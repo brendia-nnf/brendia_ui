@@ -10,16 +10,19 @@ interface BlockProps {
   ns: "coursesPage" | "courseDetail";
 }
 
-// Rate po bankama — brojevi su isti na oba jezika, prevode se samo
-// zaglavlja i "Bez kamata". NAPOMENA: uvjete po bankama klijentica
-// potvrđuje s Monrijem prije objave.
+// Rate po bankama prema službenoj tablici potvrđenoj s Monrijem
+// (mail 27.11.2026). Nazivi banaka i kartica isti su na oba jezika;
+// broj rata se prevodi kroz ključ (r2_12 / r2_24 / oneTime).
 const BANK_ROWS = [
-  { bank: "Privredna banka Zagreb: Maestro, Visa Premium, Visa", above80: "2–6", above500: "2–12", above1500: "2–36" },
-  { bank: "Zagrebačka banka: Visa AM i Visa Business", above80: "2–6", above500: "2–12", above1500: "2–36**" },
-  { bank: "Zagrebačka banka: Maestro, Visa debitna kartica, Mastercard", above80: "2–6", above500: "2–12", above1500: "2–24" },
-  { bank: "Erste&Steiermärkische Bank: Mastercard, Maestro, Visa", above80: "2–6", above500: "2–12", above1500: "2–12" },
-  { bank: "Erste&Steiermärkische Bank: Diners Club i Discover", above80: "2–6", above500: "2–12", above1500: "2–36" },
-];
+  { bank: "Privredna banka Zagreb (PBZ)", cards: "Maestro, Visa", installments: "r2_12" },
+  { bank: "Privredna banka Zagreb (PBZ)", cards: "Mastercard", installments: "oneTime" },
+  { bank: "Zagrebačka banka (ZABA)", cards: "Mastercard, Maestro, Visa", installments: "r2_12" },
+  { bank: "Erste&Steiermärkische Bank (ECC)", cards: "Mastercard, Maestro, Visa", installments: "r2_12" },
+  { bank: "Erste&Steiermärkische Bank (ECC)", cards: "Diners Club", installments: "r2_24" },
+  { bank: "Erste&Steiermärkische Bank (ECC)", cards: "JCB, Discover", installments: "r2_12" },
+  { bank: "OTP banka", cards: "Maestro", installments: "oneTime" },
+  { bank: "PBZ Card", cards: "Visa Premium (ex Amex)", installments: "r2_12" },
+] as const;
 
 export function PaymentMethodsBlock({ ns }: BlockProps) {
   const t = useTranslations(`${ns}.paymentMethods`);
@@ -40,24 +43,20 @@ export function PaymentMethodsBlock({ ns }: BlockProps) {
       </ul>
 
       <div className="overflow-x-auto -mx-2 px-2">
-        <table className="w-full min-w-[640px] text-sm">
+        <table className="w-full min-w-[560px] text-sm">
           <thead>
             <tr className="border-b border-primary/15">
-              <th className="text-left py-3 pr-4 font-heading text-primary font-normal">{t("table.cards")}</th>
-              <th className="text-center py-3 px-3 font-heading text-primary font-normal">{t("table.above80")}</th>
-              <th className="text-center py-3 px-3 font-heading text-primary font-normal">{t("table.above500")}</th>
-              <th className="text-center py-3 px-3 font-heading text-primary font-normal">{t("table.above1500")}</th>
-              <th className="text-center py-3 pl-3 font-heading text-primary font-normal">{t("table.interest")}</th>
+              <th className="text-left py-3 pr-4 font-heading text-primary font-normal">{t("table.bank")}</th>
+              <th className="text-center py-3 px-3 font-heading text-primary font-normal">{t("table.cards")}</th>
+              <th className="text-center py-3 pl-3 font-heading text-primary font-normal">{t("table.installments")}</th>
             </tr>
           </thead>
           <tbody>
             {BANK_ROWS.map((row, i) => (
               <tr key={i} className="border-b border-primary/5">
                 <td className="py-3 pr-4 text-primary/80">{row.bank}</td>
-                <td className="py-3 px-3 text-center text-primary/70">{row.above80}</td>
-                <td className="py-3 px-3 text-center text-primary/70">{row.above500}</td>
-                <td className="py-3 px-3 text-center text-primary/70">{row.above1500}</td>
-                <td className="py-3 pl-3 text-center text-primary/70">{t("table.interestFree")}</td>
+                <td className="py-3 px-3 text-center text-primary/70">{row.cards}</td>
+                <td className="py-3 pl-3 text-center text-primary/70">{t(`table.${row.installments}`)}</td>
               </tr>
             ))}
           </tbody>

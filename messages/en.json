@@ -458,18 +458,18 @@
       "intro": "With the option of an R-1 invoice, you can pay for the education:",
       "bullets": [
         "by card or bank transfer",
-        "in one payment with cards of all banks: Premium Visa Card, Diners, Maestro, Mastercard, Visa Electron, Visa",
-        "in interest-free installments, according to the table"
+        "in a single payment with any card",
+        "in installments, according to the table below"
       ],
       "table": {
+        "bank": "Issuing bank",
         "cards": "Cards",
-        "above80": "Installments (above €80)",
-        "above500": "Installments (above €500)",
-        "above1500": "Installments (above €1,500)",
-        "interest": "Interest",
-        "interestFree": "Interest-free"
+        "installments": "Number of installments",
+        "r2_12": "2–12 installments",
+        "r2_24": "2–24 installments",
+        "oneTime": "One-time payment"
       },
-      "note": "*For amounts up to €80 only one-time card payment is possible, with cards of all banks. **Available only for individual Mastercard credit cards."
+      "note": "One-time payment is possible with all cards. Installment payments are available for the cards and issuing banks listed above, under the agreed terms."
     }
   },
   "courseDetail": {
@@ -714,18 +714,18 @@
       "intro": "With the option of an R-1 invoice, you can pay for the education:",
       "bullets": [
         "by card or bank transfer",
-        "in one payment with cards of all banks: Premium Visa Card, Diners, Maestro, Mastercard, Visa Electron, Visa",
-        "in interest-free installments, according to the table"
+        "in a single payment with any card",
+        "in installments, according to the table below"
       ],
       "table": {
+        "bank": "Issuing bank",
         "cards": "Cards",
-        "above80": "Installments (above €80)",
-        "above500": "Installments (above €500)",
-        "above1500": "Installments (above €1,500)",
-        "interest": "Interest",
-        "interestFree": "Interest-free"
+        "installments": "Number of installments",
+        "r2_12": "2–12 installments",
+        "r2_24": "2–24 installments",
+        "oneTime": "One-time payment"
       },
-      "note": "*For amounts up to €80 only one-time card payment is possible, with cards of all banks. **Available only for individual Mastercard credit cards."
+      "note": "One-time payment is possible with all cards. Installment payments are available for the cards and issuing banks listed above, under the agreed terms."
     },
     "refundPolicy": {
       "title": "Refund and cancellation policy",
