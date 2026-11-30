@@ -6,6 +6,7 @@ import {
   AboutFounder,
   AppDownload,
   CTA,
+  GoogleReviews,
 } from "@/components/sections";
 import { OrganizationSchema, WebsiteSchema } from "@/components/shared";
 
@@ -19,6 +20,7 @@ export default function HomePage() {
       <VideoIntro />
       <CoursePreview />
       <AboutFounder />
+      <GoogleReviews />
       <AppDownload />
       <CTA />
     </>

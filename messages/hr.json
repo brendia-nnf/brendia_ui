@@ -1491,5 +1491,11 @@
     "note": "Dva dana praktične edukacije uživo u maloj grupi, najviše {seats} polaznica. Naučite postavljati, održavati i skidati weft ekstenzije Brendia Pro® metodom, kako biste ih odmah nakon edukacije mogli ponuditi svojim klijenticama.",
     "cta": "Rezervirajte mjesto",
     "close": "Zatvori"
+  },
+  "reviews": {
+    "tagline": "Google recenzije",
+    "title": "Što kažu naše polaznice",
+    "basedOn": "{count} recenzija na Googleu",
+    "leaveReview": "Ostavite recenziju"
   }
 }

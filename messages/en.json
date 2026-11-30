@@ -1491,5 +1491,11 @@
     "note": "Two days of hands-on, in-person education in a small group of up to {seats} participants. Learn how to install, maintain and remove weft extensions using the Brendia Pro® method, so you can offer them to your clients right after the education.",
     "cta": "Reserve your spot",
     "close": "Close"
+  },
+  "reviews": {
+    "tagline": "Google reviews",
+    "title": "What our students say",
+    "basedOn": "{count} reviews on Google",
+    "leaveReview": "Leave a review"
   }
 }

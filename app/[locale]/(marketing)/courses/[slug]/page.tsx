@@ -24,6 +24,7 @@ import {
   GroupScheduleCard,
   useGroupSession,
   InquiryForm,
+  GoogleReviews,
 } from "@/components/sections";
 import {
   getCourseByUrlSlug,
@@ -373,6 +374,9 @@ export default function CoursePage({ params }: PageProps) {
           </Container>
         </section>
       )}
+
+      {/* Google recenzije (prikazuje se kad profil bude verificiran) */}
+      <GoogleReviews />
 
       {/* CTA */}
       <section className="py-20 md:py-32 bg-primary text-white">

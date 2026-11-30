@@ -18,3 +18,4 @@ export {
 export { GroupScheduleCard, useGroupSession } from "./GroupScheduleCard";
 export type { GroupSession } from "./GroupScheduleCard";
 export { InquiryForm } from "./InquiryForm";
+export { GoogleReviews } from "./Reviews";
