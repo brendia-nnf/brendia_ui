@@ -107,13 +107,6 @@ export function CoursePreview() {
               data-course
               className="relative bg-white p-8 flex flex-col"
             >
-              {/* Prva grupa badge */}
-              {program.key === "group" && (
-                <div className="absolute -top-4 left-8 bg-secondary text-white px-4 py-1 text-xs font-medium tracking-wider uppercase">
-                  {t("group.firstGroupNote")}
-                </div>
-              )}
-
               {/* Program header */}
               <div className="mb-6">
                 <p className="text-secondary text-sm font-medium mb-2">

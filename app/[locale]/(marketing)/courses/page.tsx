@@ -268,11 +268,6 @@ export default function CoursesPage() {
                     className="object-cover"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent" />
-                  {program.key === "group" && (
-                    <div className="absolute top-0 left-0 bg-secondary text-white px-3 py-1 text-xs font-medium tracking-wider uppercase z-10">
-                      {t("courses.group.firstGroupNote")}
-                    </div>
-                  )}
                   <div className="absolute bottom-4 left-6 right-6">
                     <p className="text-white/80 text-sm">{t(`courses.${program.key}.subtitle`)}</p>
                     <h3 className="text-xl font-heading text-white">{t(`courses.${program.key}.title`)}</h3>
