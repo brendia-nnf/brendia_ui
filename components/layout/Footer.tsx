@@ -268,8 +268,8 @@ export function Footer() {
               )}
             </div>
             <p className="text-white/50 text-xs text-center mb-8">
-              Plaćanje se vrši debitnim/kreditnim karticama {ACCEPTED_CARDS}.
-              Sigurnu obradu plaćanja osigurava{" "}
+              Plaćanje je moguće debitnim i kreditnim karticama {ACCEPTED_CARDS}.
+              Sigurnu i pouzdanu obradu svih kartičnih plaćanja osigurava{" "}
               {process.env.NEXT_PUBLIC_PAYMENT_MODE === "monri"
                 ? "Monri Payments"
                 : "Stripe"}

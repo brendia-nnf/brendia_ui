@@ -99,7 +99,7 @@ export function PaymentLogos({
             variant === "dark" ? "text-white/60" : "text-primary/60"
           }`}
         >
-          Plaćanje se vrši debitnim/kreditnim karticama {ACCEPTED_CARDS}.
+          Plaćanje je moguće debitnim i kreditnim karticama {ACCEPTED_CARDS}.
         </p>
       )}
 

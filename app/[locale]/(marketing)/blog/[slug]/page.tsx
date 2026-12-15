@@ -63,14 +63,24 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const post = await getPost(slug);
   if (!post) return {};
 
+  // Pri dijeljenju (Facebook/WhatsApp) uvijek ide naslov članka, ne SEO
+  // meta_title; twitter:* se mora eksplicitno postaviti jer inače naslijedi
+  // default iz root layouta (naslov početne stranice)
+  const shareImage = post.og_image_url || post.cover_image_url || undefined;
   return {
     title: post.meta_title || post.title,
     description: post.meta_description || post.excerpt || undefined,
     openGraph: {
-      title: post.meta_title || post.title,
+      title: post.title,
       description: post.meta_description || post.excerpt || undefined,
       type: "article",
-      images: post.og_image_url || post.cover_image_url || undefined,
+      images: shareImage,
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: post.title,
+      description: post.meta_description || post.excerpt || undefined,
+      images: shareImage,
     },
   };
 }
@@ -160,12 +170,16 @@ export default async function BlogPostPage({ params }: PageProps) {
           <section className="bg-cream pb-12">
             <Container>
               <div className="max-w-4xl mx-auto relative aspect-[16/9]">
+                {/* Direktno iz storagea (unoptimized): Vercelova kvota za
+                    optimizaciju zna biti potrošena i slike bi pukle; og
+                    varijanta je već smanjena za web */}
                 <Image
-                  src={post.cover_image_url}
+                  src={post.og_image_url || post.cover_image_url}
                   alt={post.cover_image_alt || post.title}
                   fill
                   className="object-cover"
                   priority
+                  unoptimized
                 />
               </div>
             </Container>

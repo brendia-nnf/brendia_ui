@@ -61,21 +61,21 @@
   },
   "cta": {
     "tagline": "Započnite svoje putovanje",
-    "title": "Spremni ste transformirati svoju karijeru?",
+    "title": "Spremni ste naučiti Brendia Pro® metodu?",
     "description": "Podignite svoje umijeće s Brendia Pro® certifikacijom. Vaše putovanje do traženog stručnjaka za ekstenzije počinje ovdje.",
-    "viewCourses": "Pogledajte tečajeve",
+    "viewCourses": "Pogledajte edukacije",
     "contactUs": "Kontaktirajte nas",
     "lifetimeAccess": "Pristup video lekcijama 36 mjeseci",
     "officialCertification": "Službena certifikacija",
     "paymentPlans": "Dostupne rate"
   },
   "footer": {
-    "description": "Premium edukacija za weft ekstenzije od Nikoline Kljaić. Transformirajte svoju karijeru s našim certifikacijskim tečajevima.",
+    "description": "Edukacija za šivane weft ekstenzije po Brendia Pro® metodi.",
     "company": "Tvrtka",
     "support": "Podrška",
     "legal": "Pravno",
     "about": "O nama",
-    "courses": "Tečajevi",
+    "courses": "Edukacija",
     "contact": "Kontakt",
     "faq": "FAQ",
     "privacyPolicy": "Politika privatnosti",
@@ -249,7 +249,7 @@
   "coursesPage": {
     "hero": {
       "tagline": "Profesionalna certifikacija",
-      "title": "Transformirajte svoju karijeru",
+      "title": "Odaberite svoj put do Brendia Pro® certifikata",
       "description": "Podignite svoje umijeće s Brendia Pro® certifikacijom. Odaberite program koji odgovara vašim ciljevima i započnite svoje putovanje danas.",
       "selfPaced": "Online vlastitim tempom ili uživo",
       "lifetimeAccess": "Pristup video lekcijama 36 mjeseci",
@@ -257,7 +257,7 @@
     },
     "video": {
       "title": "Nikolina o edukaciji",
-      "description": "Nikolina objašnjava što ćete naučiti i kako ovi tečajevi mogu transformirati vašu karijeru",
+      "description": "Nikolina objašnjava što ćete naučiti i kako izgleda edukacija po Brendia Pro® metodi",
       "play": "Pokreni video",
       "pause": "Pauziraj video",
       "comingSoon": "Coming soon"
@@ -405,7 +405,7 @@
           "feature": "Termini",
           "online": "Odmah nakon uplate",
           "onlineLive": "Online odmah, dan uživo po dogovoru",
-          "group": "Novi termini uskoro",
+          "group": "Novi termin u pripremi",
           "oneDay": "Po dogovoru",
           "twoDays": "Po dogovoru"
         }
@@ -471,17 +471,17 @@
     }
   },
   "courseDetail": {
-    "backToCourses": "Povratak na tečajeve",
+    "backToCourses": "Povratak na edukacije",
     "enrollNow": "Upišite se sada",
     "whatsIncluded": "Što je uključeno",
     "accessExtensionNote": "Nakon isteka tog razdoblja pristup možete produljiti prema tada važećim uvjetima i cjeniku Akademije.",
     "curriculum": {
-      "title": "Kurikulum tečaja",
+      "title": "Kurikulum edukacije",
       "description": "Sveobuhvatni moduli osmišljeni da vas vode od osnova do majstorstva"
     },
     "cta": {
       "title": "Spremni započeti svoje putovanje?",
-      "description": "Transformirajte svoju karijeru s Brendia Pro® certifikacijom.",
+      "description": "Odaberite svoj put do Brendia Pro® certifikata.",
       "enrollIn": "Upišite se u {course}",
       "haveQuestions": "Imate pitanja?",
       "paymentPlans": "Saznajte više o načinima plaćanja"
@@ -661,7 +661,12 @@
       "enrollBy": "Upis traje do {date}. Mjesto potvrđujete uplatom predujma od 30 %.",
       "openNow": "Upisi su otvoreni",
       "soldOut": "Sva mjesta za ovaj termin su popunjena. Javite nam se za sljedeći termin.",
-      "closed": "Upis je trenutno zatvoren. Nove termine objavljujemo uskoro."
+      "closed": "Sljedeća grupna edukacija je u pripremi! Ostavite nam svoje kontakt podatke, a mi ćemo vam se javiti među prvima čim objavimo novi termin.",
+      "leaveContact": "Ostavite kontakt podatke"
+    },
+    "groupInterest": {
+      "title": "Ostavite nam svoje kontakt podatke",
+      "subtitle": "Javit ćemo vam se među prvima čim objavimo termin sljedeće grupne edukacije."
     },
     "inquiryBlock": {
       "title": "Termin po dogovoru",
@@ -841,8 +846,8 @@
     },
     "cta": {
       "title": "Spremni pridružiti se našoj zajednici?",
-      "description": "Otkrijte kako Brendia Pro® certifikacija može transformirati vašu karijeru i otvoriti nove mogućnosti.",
-      "exploreCourses": "Istražite tečajeve",
+      "description": "Otkrijte kako vam Brendia Pro® certifikacija može otvoriti nove mogućnosti.",
+      "exploreCourses": "Istražite edukacije",
       "getInTouch": "Stupite u kontakt"
     }
   },
@@ -900,7 +905,7 @@
           },
           {
             "question": "Koje su opcije plaćanja dostupne?",
-            "answer": "Uz mogućnost izdavanja R-1 računa, edukaciju možete platiti karticom ili uplatom na račun. Karticom možete platiti jednokratno ili na rate bez kamata, ovisno o banci i iznosu. Detaljna tablica rata po bankama nalazi se na stranici Tečajevi."
+            "answer": "Uz mogućnost izdavanja R-1 računa, edukaciju možete platiti karticom ili uplatom na račun. Karticom možete platiti jednokratno ili na rate bez kamata, ovisno o banci i iznosu. Detaljna tablica rata po bankama nalazi se na stranici Edukacija."
           },
           {
             "question": "Postoji li politika povrata?",
@@ -1122,7 +1127,7 @@
       "description": "Vaše plaćanje nije obrađeno. Nikakvi troškovi nisu naplaćeni na vaš račun.",
       "helpText": "Ako ste imali problema ili ste se predomislili, tu smo da pomognemo. Slobodno nam se javite s bilo kakvim pitanjima.",
       "tryAgain": "Pokušajte ponovno",
-      "viewCourses": "Pogledajte tečajeve",
+      "viewCourses": "Pogledajte edukacije",
       "contactSupport": "Kontaktirajte podršku",
       "faqLink": "Pitanja o upisu?",
       "checkFaq": "Provjerite naša pitanja",

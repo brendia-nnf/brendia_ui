@@ -55,7 +55,15 @@ export function GroupScheduleCard({
       <h3 className="text-xl font-heading text-primary mb-4">{t("title")}</h3>
 
       {!session ? (
-        <p className="text-primary/60 text-sm">{t("closed")}</p>
+        <div className="space-y-4">
+          <p className="text-primary/60 text-sm leading-relaxed">{t("closed")}</p>
+          <a
+            href="#inquiry"
+            className="inline-block text-sm font-medium text-secondary underline underline-offset-4 hover:text-primary transition-colors"
+          >
+            {t("leaveContact")}
+          </a>
+        </div>
       ) : (
         <div className="space-y-3 text-sm text-primary/70 leading-relaxed">
           <p className="text-primary font-medium text-base">

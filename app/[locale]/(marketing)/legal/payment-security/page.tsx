@@ -22,7 +22,9 @@ export default function PaymentSecurityPage() {
           <div className="max-w-3xl mx-auto prose prose-lg prose-primary">
             <h2>Načini plaćanja</h2>
             <p>
-              Plaćanje se vrši debitnim/kreditnim karticama {ACCEPTED_CARDS}.
+              Plaćanje je moguće debitnim i kreditnim karticama {ACCEPTED_CARDS}.
+              Sigurnu i pouzdanu obradu svih kartičnih plaćanja osigurava Monri
+              Payments.
             </p>
 
             <h2>Sigurnost plaćanja debitnim/kreditnim karticama</h2>

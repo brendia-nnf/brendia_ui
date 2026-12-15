@@ -89,7 +89,7 @@ export default function TermsPage() {
               odvojeno od ovih Uvjeta.
             </p>
             <p>
-              Plaćanje se vrši debitnim/kreditnim karticama {ACCEPTED_CARDS},
+              Plaćanje je moguće debitnim i kreditnim karticama {ACCEPTED_CARDS},
               putem sustava za online naplatu. Više o sigurnosti plaćanja
               pročitajte na stranici{" "}
               <Link href="/legal/payment-security">Sigurnost plaćanja</Link>.

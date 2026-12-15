@@ -6,7 +6,7 @@
   },
   "navigation": {
     "home": "Home",
-    "courses": "Courses",
+    "courses": "Education",
     "about": "About",
     "faq": "FAQ",
     "contact": "Contact",
@@ -61,21 +61,21 @@
   },
   "cta": {
     "tagline": "Start Your Journey",
-    "title": "Ready to Transform Your Career?",
+    "title": "Ready to learn the Brendia Pro® method?",
     "description": "Elevate your craft with Brendia Pro® certification. Your journey to becoming a sought-after extension specialist starts here.",
-    "viewCourses": "View Courses",
+    "viewCourses": "View education programs",
     "contactUs": "Contact Us",
     "lifetimeAccess": "36 months of video lesson access",
     "officialCertification": "Official Certification",
     "paymentPlans": "Payment Plans Available"
   },
   "footer": {
-    "description": "Premium weft extensions education by Nikolina Kljaić. Transform your career with our certification courses.",
+    "description": "Education for sewn-in weft extensions using the Brendia Pro® method.",
     "company": "Company",
     "support": "Support",
     "legal": "Legal",
     "about": "About",
-    "courses": "Courses",
+    "courses": "Education",
     "contact": "Contact",
     "faq": "FAQ",
     "privacyPolicy": "Privacy Policy",
@@ -249,7 +249,7 @@
   "coursesPage": {
     "hero": {
       "tagline": "Professional Certification",
-      "title": "Transform Your Career",
+      "title": "Choose your path to Brendia Pro® certification",
       "description": "Elevate your craft with Brendia Pro® certification. Choose the program that matches your goals and start your journey today.",
       "selfPaced": "Online at your own pace or in person",
       "lifetimeAccess": "36 months of video lesson access",
@@ -257,7 +257,7 @@
     },
     "video": {
       "title": "Nikolina on the education",
-      "description": "Nikolina explains what you'll learn and how these courses can transform your career",
+      "description": "Nikolina explains what you'll learn and what the Brendia Pro® method education looks like",
       "play": "Play video",
       "pause": "Pause video",
       "comingSoon": "Coming soon"
@@ -405,7 +405,7 @@
           "feature": "Dates",
           "online": "Immediately after payment",
           "onlineLive": "Online immediately, in-person day by arrangement",
-          "group": "New dates coming soon",
+          "group": "New date in preparation",
           "oneDay": "By arrangement",
           "twoDays": "By arrangement"
         }
@@ -471,17 +471,17 @@
     }
   },
   "courseDetail": {
-    "backToCourses": "Back to Courses",
+    "backToCourses": "Back to education",
     "enrollNow": "Enroll Now",
     "whatsIncluded": "What's Included",
     "accessExtensionNote": "After that period you can extend your access according to the Academy's then-current terms and price list.",
     "curriculum": {
-      "title": "Course Curriculum",
+      "title": "Education curriculum",
       "description": "Comprehensive modules designed to take you from foundation to mastery"
     },
     "cta": {
       "title": "Ready to Start Your Journey?",
-      "description": "Transform your career with Brendia Pro® certification.",
+      "description": "Choose your path to Brendia Pro® certification.",
       "enrollIn": "Enroll in {course}",
       "haveQuestions": "Have Questions?",
       "paymentPlans": "Learn more about payment options"
@@ -661,7 +661,12 @@
       "enrollBy": "Enrollment is open until {date}. You confirm your spot by paying a 30% deposit.",
       "openNow": "Enrollment is open",
       "soldOut": "All spots for this date are taken. Contact us for the next date.",
-      "closed": "Enrollment is currently closed. New dates will be announced soon."
+      "closed": "The next group education is in preparation! Leave us your contact details and we will reach out to you first as soon as we announce a new date.",
+      "leaveContact": "Leave your contact details"
+    },
+    "groupInterest": {
+      "title": "Leave us your contact details",
+      "subtitle": "We will contact you first as soon as we announce the date of the next group education."
     },
     "inquiryBlock": {
       "title": "Date by arrangement",
@@ -841,8 +846,8 @@
     },
     "cta": {
       "title": "Ready to Join Our Community?",
-      "description": "Discover how Brendia Pro® certification can transform your career and open new opportunities.",
-      "exploreCourses": "Explore Courses",
+      "description": "Discover how Brendia Pro® certification can open new opportunities for you.",
+      "exploreCourses": "Explore education programs",
       "getInTouch": "Get in Touch"
     }
   },
@@ -1122,7 +1127,7 @@
       "description": "Your payment was not processed. No charges have been made to your account.",
       "helpText": "If you experienced any issues or changed your mind, we're here to help. Feel free to reach out with any questions.",
       "tryAgain": "Try Again",
-      "viewCourses": "View Courses",
+      "viewCourses": "View education programs",
       "contactSupport": "Contact Support",
       "faqLink": "Questions about enrollment?",
       "checkFaq": "Check our FAQ",

@@ -20,12 +20,12 @@ const META: Record<string, { hr: PageMeta; en: PageMeta }> = {
   },
   courses: {
     hr: {
-      title: "Tečajevi za weft ekstenzije | Brendia Pro®",
+      title: "Edukacija za weft ekstenzije | Brendia Pro®",
       description:
         "Pet programa: online, online uz dan s Nikolinom, grupna i 1:1 edukacija uživo. Usporedite sadržaj i cijene te odaberite svoj.",
     },
     en: {
-      title: "Weft extension courses | Brendia Pro®",
+      title: "Weft extension education | Brendia Pro®",
       description:
         "Five programs: online, online with a day with Nikolina, group and 1:1 in-person education. Compare content and prices and choose yours.",
     },

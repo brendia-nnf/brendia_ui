@@ -100,12 +100,17 @@ export default function CoursePage({ params }: PageProps) {
   });
 
   const groupCheckoutDisabled = isGroup && loaded && !session?.open;
+  // Nema objavljenog termina grupne: umjesto kupnje nudimo ostavljanje
+  // kontakt podataka (InquiryForm), pa se javljamo kad termin bude objavljen.
+  const showGroupInterestForm = isGroup && loaded && !session;
 
   const primaryCta =
-    purchase === "inquiry" ? (
+    purchase === "inquiry" || showGroupInterestForm ? (
       <a href="#inquiry">
         <Button size="lg" className="min-w-[200px]">
-          {t("sendInquiry")}
+          {showGroupInterestForm
+            ? t("groupSchedule.leaveContact")
+            : t("sendInquiry")}
         </Button>
       </a>
     ) : (
@@ -356,16 +361,23 @@ export default function CoursePage({ params }: PageProps) {
         </Container>
       </section>
 
-      {/* Upit za termin (1:1 programi i Online + uživo) */}
-      {purchase === "inquiry" && (
+      {/* Upit za termin (1:1 programi i Online + uživo); kod grupne bez
+          objavljenog termina ista forma služi za ostavljanje kontakata */}
+      {(purchase === "inquiry" || showGroupInterestForm) && (
         <section className="py-20 md:py-32 bg-cream" id="inquiry">
           <Container>
             <div className="max-w-2xl mx-auto">
               <div className="text-center mb-10">
                 <h2 className="text-3xl font-heading text-primary mb-4">
-                  {t("inquiryForm.title")}
+                  {showGroupInterestForm
+                    ? t("groupInterest.title")
+                    : t("inquiryForm.title")}
                 </h2>
-                <p className="text-primary/60">{t("inquiryForm.subtitle")}</p>
+                <p className="text-primary/60">
+                  {showGroupInterestForm
+                    ? t("groupInterest.subtitle")
+                    : t("inquiryForm.subtitle")}
+                </p>
               </div>
               <div className="bg-white p-8">
                 <InquiryForm programName={course.title} />
@@ -389,10 +401,12 @@ export default function CoursePage({ params }: PageProps) {
               {t("cta.description")}
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-              {purchase === "inquiry" ? (
+              {purchase === "inquiry" || showGroupInterestForm ? (
                 <a href="#inquiry">
                   <Button variant="secondary" size="lg">
-                    {t("sendInquiry")}
+                    {showGroupInterestForm
+                      ? t("groupSchedule.leaveContact")
+                      : t("sendInquiry")}
                   </Button>
                 </a>
               ) : (

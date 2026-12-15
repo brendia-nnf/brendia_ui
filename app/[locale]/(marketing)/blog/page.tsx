@@ -17,6 +17,7 @@ interface BlogPostCard {
   excerpt: string | null;
   cover_image_url: string | null;
   cover_image_alt: string | null;
+  og_image_url: string | null;
   published_at: string | null;
 }
 
@@ -28,7 +29,7 @@ async function getPosts(category?: string): Promise<BlogPostCard[]> {
 
   let query = supabase
     .from("blog_posts")
-    .select("slug, category, title, excerpt, cover_image_url, cover_image_alt, published_at")
+    .select("slug, category, title, excerpt, cover_image_url, cover_image_alt, og_image_url, published_at")
     .eq("is_published", true)
     .order("published_at", { ascending: false });
 
@@ -124,10 +125,11 @@ export default async function BlogPage({ params, searchParams }: PageProps) {
                   <Link href={{ pathname: "/blog/[slug]", params: { slug: post.slug } }}>
                     <div className="relative aspect-[16/10]">
                       <Image
-                        src={post.cover_image_url}
+                        src={post.og_image_url || post.cover_image_url}
                         alt={post.cover_image_alt || post.title}
                         fill
                         className="object-cover"
+                        unoptimized
                       />
                     </div>
                   </Link>
