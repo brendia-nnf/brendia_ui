@@ -11,14 +11,15 @@ interface BlockProps {
 }
 
 // Rate po bankama prema službenoj tablici potvrđenoj s Monrijem
-// (mail 27.11.2026). Nazivi banaka i kartica isti su na oba jezika;
-// broj rata se prevodi kroz ključ (r2_12 / r2_24 / oneTime).
+// (mail 27.11.2026); Diners smanjen na 2–12 rata na zahtjev klijentice
+// (mail 17.12.2026). Nazivi banaka i kartica isti su na oba jezika;
+// broj rata se prevodi kroz ključ (r2_12 / oneTime).
 const BANK_ROWS = [
   { bank: "Privredna banka Zagreb (PBZ)", cards: "Maestro, Visa", installments: "r2_12" },
   { bank: "Privredna banka Zagreb (PBZ)", cards: "Mastercard", installments: "oneTime" },
   { bank: "Zagrebačka banka (ZABA)", cards: "Mastercard, Maestro, Visa", installments: "r2_12" },
   { bank: "Erste&Steiermärkische Bank (ECC)", cards: "Mastercard, Maestro, Visa", installments: "r2_12" },
-  { bank: "Erste&Steiermärkische Bank (ECC)", cards: "Diners Club", installments: "r2_24" },
+  { bank: "Erste&Steiermärkische Bank (ECC)", cards: "Diners Club", installments: "r2_12" },
   { bank: "Erste&Steiermärkische Bank (ECC)", cards: "JCB, Discover", installments: "r2_12" },
   { bank: "OTP banka", cards: "Maestro", installments: "oneTime" },
   { bank: "PBZ Card", cards: "Visa Premium (ex Amex)", installments: "r2_12" },

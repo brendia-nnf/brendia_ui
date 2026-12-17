@@ -464,7 +464,6 @@
         "cards": "Cards",
         "installments": "Number of installments",
         "r2_12": "2–12 installments",
-        "r2_24": "2–24 installments",
         "oneTime": "One-time payment"
       },
       "note": "One-time payment is possible with all cards. Installment payments are available for the cards and issuing banks listed above, under the agreed terms."
@@ -724,7 +723,6 @@
         "cards": "Cards",
         "installments": "Number of installments",
         "r2_12": "2–12 installments",
-        "r2_24": "2–24 installments",
         "oneTime": "One-time payment"
       },
       "note": "One-time payment is possible with all cards. Installment payments are available for the cards and issuing banks listed above, under the agreed terms."

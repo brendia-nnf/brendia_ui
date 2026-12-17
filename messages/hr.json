@@ -464,7 +464,6 @@
         "cards": "Kartice",
         "installments": "Broj rata",
         "r2_12": "2–12 rata",
-        "r2_24": "2–24 rate",
         "oneTime": "Jednokratno"
       },
       "note": "Jednokratno plaćanje moguće je putem svih kartica. Obročna otplata dostupna je za navedene kartice i banke izdavatelje, prema ugovorenim uvjetima."
@@ -724,7 +723,6 @@
         "cards": "Kartice",
         "installments": "Broj rata",
         "r2_12": "2–12 rata",
-        "r2_24": "2–24 rate",
         "oneTime": "Jednokratno"
       },
       "note": "Jednokratno plaćanje moguće je putem svih kartica. Obročna otplata dostupna je za navedene kartice i banke izdavatelje, prema ugovorenim uvjetima."
