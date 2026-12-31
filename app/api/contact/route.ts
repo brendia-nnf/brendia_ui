@@ -36,10 +36,37 @@ function checkRateLimit(ip: string): boolean {
 const MIN_FILL_TIME = 4000;
 const MAX_FORM_AGE = 24 * 60 * 60 * 1000;
 
+// Redirect/shortener domains abused by the 2026-12 prize-scam wave; a real
+// inquiry never links to these
+const SPAM_LINK_DOMAINS =
+  /(telegra\.ph|share\.google|t\.me|bit\.ly|tinyurl\.com|cutt\.ly|rb\.gy|is\.gd|goo\.su|clck\.ru)/i;
+const URL_PATTERN = /(https?:\/\/|www\.)/i;
+
 // Spam signatures seen in the 2026-11-26 bot wave: random-case gibberish
 // names ("QoOQXPJLGhySdIHFmEAGbl") and gmail dot-trick addresses
 // ("k.yl.ie.m.yhr.e.1.2.3.2@gmail.com")
-function looksLikeSpam(name: string, email: string): string | null {
+function looksLikeSpam(
+  name: string,
+  email: string,
+  subject: string,
+  message: string
+): string | null {
+  // 2026-12 wave: URL in the name/subject field, message is a prize-scam
+  // line pointing at a redirect service; fresh IP + email every time, fills
+  // the form slowly enough to pass the timing check
+  if (URL_PATTERN.test(name)) {
+    return "url in name";
+  }
+  if (URL_PATTERN.test(subject)) {
+    return "url in subject";
+  }
+  if (
+    SPAM_LINK_DOMAINS.test(message) ||
+    SPAM_LINK_DOMAINS.test(name) ||
+    SPAM_LINK_DOMAINS.test(subject)
+  ) {
+    return "spam link domain";
+  }
   const caseTransitions = (name.match(/[a-z][A-Z]/g) || []).length;
   if (!name.includes(" ") && name.length >= 10 && caseTransitions >= 2) {
     return "gibberish name";
@@ -114,7 +141,12 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    const spamSignature = looksLikeSpam(name.trim(), email.toLowerCase().trim());
+    const spamSignature = looksLikeSpam(
+      name.trim(),
+      email.toLowerCase().trim(),
+      String(subject),
+      String(message)
+    );
     if (spamSignature) {
       return silentDrop(spamSignature, ip);
     }
